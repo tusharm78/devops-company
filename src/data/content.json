@@ -1,0 +1,104 @@
+{
+  "youtube": [
+    {
+      "id": 1,
+      "title": "DevOps Bootcamp 2025",
+      "instructor": "Abhishek Veeramalla",
+      "thumbnail": "https://img.youtube.com/vi/hQcFE0RD0cQ/maxresdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=hQcFE0RD0cQ",
+      "description": "Complete DevOps roadmap and hands-on training including Docker, Kubernetes, and CI/CD.",
+      "tags": ["DevOps", "Docker", "Kubernetes"]
+    },
+    {
+      "id": 2,
+      "title": "AWS Cloud for Beginners",
+      "instructor": "Abhishek Veeramalla",
+      "thumbnail": "https://img.youtube.com/vi/Ul1s1y8Fk5U/maxresdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=Ul1s1y8Fk5U",
+      "description": "Master AWS fundamentals with real-world scenarios and practical examples.",
+      "tags": ["AWS", "Cloud", "Infrastructure"]
+    },
+    {
+      "id": 3,
+      "title": "Terraform Zero to Hero",
+      "instructor": "Abhishek Veeramalla",
+      "thumbnail": "https://img.youtube.com/vi/l5k1ai_GBDE/maxresdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=l5k1ai_GBDE",
+      "description": "Infrastructure as Code mastery with Terraform. Build production-grade infrastructure.",
+      "tags": ["Terraform", "IaC", "Automation"]
+    },
+    {
+        "id": 4,
+        "title": "Shell Scripting for DevOps",
+        "instructor": "Abhishek Veeramalla",
+        "thumbnail": "https://img.youtube.com/vi/zsajZZ-E0e0/maxresdefault.jpg",
+        "link": "https://www.youtube.com/watch?v=zsajZZ-E0e0",
+        "description": "Automate your daily tasks with Shell Scripting. Essential for every DevOps Engineer.",
+        "tags": ["Shell", "Linux", "Automation"]
+    }
+  ],
+  "udemy": [
+    {
+      "id": 101,
+      "title": "Jenkins - The Complete Guide",
+      "instructor": "Abhishek Veeramalla",
+      "price": "$12.99",
+      "rating": 4.8,
+      "image": "https://img-c.udemycdn.com/course/480x270/4461324_7b5d_3.jpg",
+      "link": "https://www.udemy.com/course/jenkins-from-zero-to-hero/",
+      "description": "Master Jenkins CI/CD pipelines with Groovy scripting and Docker integration.",
+      "tags": ["Jenkins", "CI/CD", "DevOps"]
+    },
+    {
+      "id": 102,
+      "title": "Python for DevOps",
+      "instructor": "Abhishek Veeramalla",
+      "price": "$14.99",
+      "rating": 4.7,
+      "image": "https://img-c.udemycdn.com/course/480x270/4996674_c9d1.jpg",
+      "link": "https://www.udemy.com/course/python-for-devops-masterclass/",
+      "description": "Learn Python scripting specifically tailored for DevOps automation tasks.",
+      "tags": ["Python", "Scripting", "Automation"]
+    },
+    {
+      "id": 103,
+      "title": "Kubernetes Masterclass",
+      "instructor": "Abhishek Veeramalla",
+      "price": "$11.99",
+      "rating": 4.9,
+      "image": "https://img-c.udemycdn.com/course/480x270/5283992_b94e.jpg",
+      "link": "https://www.udemy.com/course/kubernetes-masterclass/",
+      "description": "Deep dive into Kubernetes architecture, networking, security, and operator pattern.",
+      "tags": ["Kubernetes", "Orchestration", "Cloud Native"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 201,
+      "title": "E-Commerce Microservices",
+      "client": "RetailGiant Inc.",
+      "role": "Cloud Architect",
+      "image": "https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&q=80&w=800",
+      "description": "Designed and implemented a scalable microservices architecture using Kubernetes and AWS.",
+      "technologies": ["AWS", "K8s", "Go", "gRPC"]
+    },
+    {
+      "id": 202,
+      "title": "FinTech Compliance Pipeline",
+      "client": "SecureBank",
+      "role": "DevOps Engineer",
+      "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800",
+      "description": "Automated security compliance checks and deployment pipelines for financial software.",
+      "technologies": ["Azure DevOps", "Terraform", "SonarQube"]
+    },
+    {
+      "id": 203,
+      "title": "Healthcare Data Lake",
+      "client": "HealthPlus",
+      "role": "Data Engineer",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=800",
+      "description": "Built a secure data lake for caching and analyzing patient records using BigQuery.",
+      "technologies": ["GCP", "BigQuery", "Python", "Airflow"]
+    }
+  ]
+}
